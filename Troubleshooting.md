@@ -26,3 +26,7 @@ Edit your `~/.pulse/daemon.conf` configuration file, and append the folowing:
     default-sample-rate = 44100
 
 Now restart your pulseaudio by typing `pulseaudio -k` into a terminal. Try NoiseTorch again.
+
+## My microphone is displayed in orange and sais "(incompatible?)"
+
+These are devices that are likely affected by a bug in PulseAudio. A patch for PulseAudio is [available here](https://github.com/lawl/NoiseTorch/issues/30#issuecomment-661193314). If you have a microphone that shows up in orange, marked as incompatible, and can compile PulseAudio from source, please test this patch and report back if this fixes it.
