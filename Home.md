@@ -1,1 +1,1 @@
-Welcome to the NoiseTorch wiki!
+For now we only have the [[Troubleshooting]] page.
