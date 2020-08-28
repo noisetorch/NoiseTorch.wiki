@@ -1,4 +1,4 @@
-If you have an issue with NoiseTorch, you can either find logs written to standard out, or you can find a log file in `/tmp/noisetorch.log`
+If you have an issue with NoiseTorch, you can either find logs written to standard out, or you can find a log file in `/tmp/noisetorch-<timestamp>.log`
 
 Please always attach this file when reporting a bug in NoiseTorch.
 
