@@ -1,4 +1,4 @@
-You can create a polkit configuration to automatically allow NoiseTorch to elevate without having to enter your password.
+Ideally this will be changed in the future. For now, you can create a polkit configuration to automatically allow NoiseTorch to elevate without having to enter your password.
 
 Create a file `/usr/share/polkit-1/actions/org.noisetorch.pulselimit.policy` with the following content and remember to substitute your username in:
 
