@@ -1,1 +1,1 @@
-For now we only have the [[Troubleshooting]] page.
+See the sidebar for available pages.
