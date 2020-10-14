@@ -13,11 +13,11 @@ Set your output device to the echo cancelled sink:
 ```
 pacmd set-default-sink echoCancel_sink
 ```
-Stop any existing Noisetorch instance:
+Stop any existing Noisetorch instance, via the UI or command-line:
 ```
 noisetorch -u
 ```
-Start NoiseTorch with the echo cancelled source:
+Start NoiseTorch with the echo cancelled source, via the UI or command-line:
 ```
 noisetorch -i -s "echoCancel_source"
 ```
