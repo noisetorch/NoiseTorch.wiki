@@ -1,3 +1,5 @@
+**Note:** Since 0.8.0 this is slightly outdated as we do use `CAP_SYS_RESOURCE`, but root is still required to give us `CAP_SYS_RESOURCE`. If you give it manually after installation and every update, root is not required.
+
 This is expected and required to work around a problem.
 
 We're in a bit of a weird situation here where you can just click cancel on this root prompt and it *may* work, but root is required to make it work reliably.
