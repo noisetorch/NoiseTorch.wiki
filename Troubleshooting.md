@@ -29,7 +29,7 @@ Now restart your pulseaudio by typing `pulseaudio -k` into a terminal. Try Noise
 
 ## My microphone is displayed in orange and sais "(incompatible?)"
 
-There is a fix available for this now, but it requires building both PulseAudio and NoiseTorch from source. PulseAudio requires [this](https://gitlab.freedesktop.org/gchini/pulseaudio/-/commit/0efae0488ccd4536926f5fa2b4cf524e63da9095) patch which has been merged upstream a month ago to trickle down into distributions.
+There is a fix available for this now, but it requires building both PulseAudio and NoiseTorch from source. PulseAudio requires [this](https://gitlab.freedesktop.org/gchini/pulseaudio/-/commit/0efae0488ccd4536926f5fa2b4cf524e63da9095) patch to trickle down into distributions.
 
 **Additionally:** We have another fix on our side which has been [committed](https://github.com/lawl/NoiseTorch/commit/febccb207b518aa73d142acae2befa9d20e427d8) and will be part of the NoiseTorch 0.11 release.
 
