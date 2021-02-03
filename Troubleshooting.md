@@ -27,6 +27,24 @@ Edit your `~/.pulse/daemon.conf` configuration file, and append the folowing:
 
 Now restart your pulseaudio by typing `pulseaudio -k` into a terminal. Try NoiseTorch again.
 
+## NoiseTorch is stuck on a "CAP_SYS_RESOURCE" screen and the grant capabilities button doesn't work
+
+Check your log file for a line like
+
+    Couldn't setcap self as root: exit status 127
+
+If you see that, your `pkexec` doesn't allow us to elevate. Either fix that or grant the binary the permissions yourself according to the install instructions. If you go the "not-fix-pkexec" route, you'll need to reapply that manually after each update.
+
+If you don't see that line and 
+
+    $ getcap ~/.local/bin/noisetorch
+
+sais something like
+
+    <path> cap_sys_resource=eip
+
+then it might be that your `/home` is mounted `nosuid`.
+
 ## My microphone is displayed in orange and sais "(incompatible?)"
 
 There is a fix available for this now, but it requires building both PulseAudio and NoiseTorch from source. PulseAudio requires [this](https://gitlab.freedesktop.org/gchini/pulseaudio/-/commit/0efae0488ccd4536926f5fa2b4cf524e63da9095) patch to trickle down into distributions.
