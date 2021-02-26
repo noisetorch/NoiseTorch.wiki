@@ -13,7 +13,7 @@ If this does not solve your problem, you should take a look at your audio with `
 Go to the "Input Devices" tab and speak into your microphone, and also observe the bars when talking.  
 
 Does the bar for your regular microphone move? If it does not, then it is likely an issue with your Microphone.  
-If the bar for your regular  microphone moves, but your NoiseTorch Microphone doesn't, go to the Output Devices tab and again speak into your microphone. Do none of the volume bars on either "Null Output", or "LADSPA Plugin Noise Suppressor for Voice (Mono) on Null Output" move?
+If the bar for your regular  microphone moves, but your NoiseTorch Microphone doesn't, go to the Output Devices tab and again speak into your microphone. Do none of the volume bars on either "Null Output", or "LADSPA Plugin Noise Suppressor for Voice (Mono) on Null Output" move? Are any of them muted?
 
 If  they do move, it may be that your microphone reports as being stereo but only sends audio on one channel. You will need to fix that up in pulseaudio yourself, [the Arch wiki has a section about it](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Another_Possible_Cause)
 
