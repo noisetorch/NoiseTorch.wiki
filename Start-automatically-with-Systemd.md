@@ -50,7 +50,3 @@ Replace `$DEVICEUNIT` and `$DEVICEID` with the info found in the previous steps.
 Reload systemd so it picks up the new service: `systemctl --user daemon-reload`
 
 Start and enable the service: `systemctl --user start noisetorch && systemctl --user enable noisetorch`
-
-## Optional: Allow passwordless `pkexec`
-
-If you don't want to enter your password when the service starts, you can create a PolicyKit policy configuration to automatically allow NoiseTorch to elevate without prompting for your password. See [I don't want to enter my password everytime](https://github.com/lawl/NoiseTorch/wiki/I-don't-want-to-enter-my-password-everytime).
