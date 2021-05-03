@@ -1,4 +1,4 @@
-**Note:** This is not recommended, as NoiseTorch will always use some CPU even when not in use. See the [upstream module issue](https://github.com/werman/noise-suppression-for-voice/issues/15) and its [upstream PulseAudio issue](https://gitlab.freedesktop.org/pulseaudio/pulseaudio/-/issues/869).
+**Note:** This is not recommended, as NoiseTorch will always use some CPU even when not in use. See the [upstream PulseAudio issue](https://gitlab.freedesktop.org/pulseaudio/pulseaudio/-/issues/869).
 
 ---
 
