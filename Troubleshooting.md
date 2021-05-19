@@ -1,6 +1,6 @@
-If you have an issue with NoiseTorch, you can find logs written to `/tmp/noisetorch-<timestamp>.log`
+If you have an issue with NoiseTorch, you can make it output debug information by starting it with `noisetorch -log`.
 
-Please always attach this file when reporting a bug in NoiseTorch.
+Please always attach this output as a file when reporting a bug in NoiseTorch. You can write this to a file with `noisetorch -log > noisetorch.log`.
 
 Here are a few issues users encountered and how to solve them:
 
