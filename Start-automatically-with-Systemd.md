@@ -34,6 +34,9 @@ Put the following content in `~/.config/systemd/user/noisetorch.service`:
 Description=Noisetorch Noise Cancelling
 Requires=$DEVICEUNIT
 After=$DEVICEUNIT
+# Depending on if you're using pulseaudio or pipewire, uncomment the correct line
+# After=pulseaudio.service
+# After=pipewire.service
 
 [Service]
 Type=simple
@@ -45,8 +48,11 @@ ExecStop=%h/.local/bin/noisetorch -u
 WantedBy=default.target
 ```
 
-Replace `$DEVICEUNIT` and `$DEVICEID` with the info found in the previous steps.
+Replace `$DEVICEUNIT` and `$DEVICEID` with the info found in the previous steps. Uncomment the correct `After` target, for pipewire or pulseaudio, depending on which one you're using.
 
 Reload systemd so it picks up the new service: `systemctl --user daemon-reload`
 
 Start and enable the service: `systemctl --user start noisetorch && systemctl --user enable noisetorch`
+
+
+This guide was originally provided by [@detjensrobert](https://github.com/detjensrobert). If you're opening an issue regarding anything with this guide, **make sure to tag [@detjensrobert](https://github.com/detjensrobert) in issues or you're unlikely to receive any help.**
