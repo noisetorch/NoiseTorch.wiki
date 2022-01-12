@@ -43,6 +43,8 @@ Type=simple
 RemainAfterExit=yes
 ExecStart=%h/.local/bin/noisetorch -i -s $DEVICEID -t 95
 ExecStop=%h/.local/bin/noisetorch -u
+Restart=on-failure
+RestartSec=3
 
 [Install]
 WantedBy=default.target
