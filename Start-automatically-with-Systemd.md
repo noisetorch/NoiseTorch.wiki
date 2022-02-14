@@ -1,4 +1,4 @@
-**Note:** This is not recommended, as NoiseTorch will always use some CPU even when not in use. See this [upstream PulseAudio issue](https://gitlab.freedesktop.org/pulseaudio/pulseaudio/-/issues/869).
+**Note:** This is not recommended, as NoiseTorch will always use some CPU even when not in use. See this [upstream PulseAudio issue](https://gitlab.freedesktop.org/pulseaudio/pulseaudio/-/issues/869). This may not be an issue with PipeWire. Use at your own risk.
 
 ---
 
