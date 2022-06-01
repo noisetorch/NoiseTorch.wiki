@@ -45,6 +45,13 @@ says something like
 
 then it might be that your `/home` is mounted `nosuid`.
 
+## Noisetorch does not start
+
+Aside from the setcap issue explained in the chapter above, it could be the case that your noisetorch binary does not have the executable flag:
+
+    chmod +x ~/.local/bin/noisetorch
+
+
 ## My microphone is displayed in orange and says "(incompatible?)"
 
 There is a fix available for this now, but it requires building both PulseAudio and NoiseTorch from source. PulseAudio requires [this](https://gitlab.freedesktop.org/gchini/pulseaudio/-/commit/0efae0488ccd4536926f5fa2b4cf524e63da9095) patch to trickle down into distributions.
