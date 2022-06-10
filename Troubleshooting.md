@@ -43,7 +43,9 @@ says something like
 
     <path> cap_sys_resource=eip
 
-then it might be that your `/home` is mounted `nosuid`.
+then it might be that your `/home` is mounted `nosuid`. To check if your home directory is mounted in this way, run `mount | grep home` and check for the `nosuid` mount option (inside the paranthesis). For example, an output with nosuid may look like this: `/dev/sda4 on /home type ext4 (rw,relatime,nosuid)`.
+
+It is also worth noting that when using ecryptfs to encrypt your home directory, you may end up in this situation. A common way to end up with ecryptfs is to choose to "encrypt home folder" during installation of a distribution. Note that these options are distribution dependent.
 
 ## Noisetorch does not start
 
